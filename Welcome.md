@@ -1,2 +1,2 @@
 # Welcome to the BrianTheDeveloper website wiki. 
-BrianTheDeveloper.com is an attempt to publish my knowledge on Jakarta Development. An attempt to save off work and give me something to look back to for inspiration and for my future associates to look at to get an idea of what my development style is. 
+BrianTheDeveloper.com is an attempt to publish my knowledge on Jakarta Development. It is an endeavor to archive my work and provide a reference for inspiration, as well as for my future associates to gain insight into my development style.
