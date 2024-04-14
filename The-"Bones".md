@@ -3,3 +3,10 @@ Most of what I learned about enterprise application development was gleaned from
 
 ## The Triune EAP application.  
 ![image](https://github.com/terrybjr/dev-site/assets/44714406/8de74e66-37be-4f7a-90cb-f806ed00d3cc)
+This application structure consists of 3 distinct parts. 
+
+First, a WS module that contains everything related to exposing REST services to your client. This module had much more responsibility before I started investigating IBM's Open Liberty enterprise server platform, such as specifications for API documentation using Swagger. Now, because Open Liberty implements an OpenAPI specification, documenting your APIs is as simple as requiring it within the server.xml file. Other things I've used this module for are intercepting the request/response to filter error codes and garbage heading out to the client and unilaterally setting header information (CORS, Cross-Origin Policy) and containing all of our resource classes. It helps enforce a distinction between exposed REST API's and the business logic. 
+
+Second, an EJB module that contains everything business-related. Typically, your REST services will call into this module to perform business functions. Your EJB module will contain packages containing your Data Transfer Objects, entities, infrastructure beans, and Stateless EJBs. I haven't had much experience with stateful beans, and I haven't found a problem I wasn't able to solve without them.
+
+Third, an EAR module. The EAR module is somewhat self-explanatory. There really isn't much going on within this module other than acting as an aggregator that builds all of the modules into a single deployable EAR file. With Open Liberty, however, it has slightly more responsibility. In my case, I must specify the server.xml within the module's src/main/liberty folder for Open Liberty to deploy the application correctly when using Open Liberty's Maven plugin.
