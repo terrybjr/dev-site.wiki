@@ -65,3 +65,7 @@ What is important to note though is the pom file. This module has as dependencie
 
 Both of these projects get bundled into the ear file. 
 
+This is the bare minimum we need to create a deployable ear file that can go into just about any EAP instance. And in the case of Open Liberty we get the bonus of API documentation. 
+
+![image](https://github.com/terrybjr/dev-site/assets/44714406/d1fdcf5d-2a04-4829-a685-463b7f2d9f57)
+
