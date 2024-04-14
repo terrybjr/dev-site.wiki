@@ -17,7 +17,8 @@ Third, an EAR module. The EAR module is somewhat self-explanatory. There really 
 
 The minimal enterprise ws project consists of really 4 files. 
 
-1. The pom.xml where we have a key dependency 
+### The pom.xml 
+Where we have a key dependency upon the EJB project so we can access the business logic. 
 ```
  <dependency>
             <groupId>com.brianthedeveloper</groupId>
