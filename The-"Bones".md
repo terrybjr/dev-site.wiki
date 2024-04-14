@@ -27,3 +27,19 @@ Where we have a key dependency upon the EJB project so we can access the busines
             <scope>provided</scope>
 </dependency>
 ```
+
+### The web.xml 
+For now this file is mostly empty. But you will eventually use it to define security constraints as well as wire in some request filters. 
+
+
+### Rest Application (Name doesn't matter)
+The requirement is that we have a class that extends "Application" 
+
+### HelloWorld (Any resource will do)
+We need a REST API item to test! For me this is it. 
+![image](https://github.com/terrybjr/dev-site/assets/44714406/2c52d2ad-ba52-4f7e-9927-ca74e4c11dcd)
+
+Because I'm using open liberty I don't require any additional configuration to utilize a swagger API. It just works out of the box. 
+![image](https://github.com/terrybjr/dev-site/assets/44714406/b2f318d5-fc4e-4ea0-9998-9c5c35896d92)
+
+
