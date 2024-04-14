@@ -57,6 +57,7 @@ In this case our business logic simple states Hello!
 The ear consists of a pom file and the server.xml file for liberty. I won't be doing over the liberty configuration this wiki document as I'm trying to focus on the basic "bones" of an EAP project. 
 
 What is important to note though is the pom file. This module has as dependencies the EJB and WS projects 
+
 ![image](https://github.com/terrybjr/dev-site/assets/44714406/99d0485e-8f18-4ef2-b3d0-de890ac3c262)
 
 
