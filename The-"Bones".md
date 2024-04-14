@@ -42,4 +42,25 @@ We need a REST API item to test! For me this is it.
 Because I'm using open liberty I don't require any additional configuration to utilize a swagger API. It just works out of the box. 
 ![image](https://github.com/terrybjr/dev-site/assets/44714406/b2f318d5-fc4e-4ea0-9998-9c5c35896d92)
 
+## btd-app-ejb 
+![image](https://github.com/terrybjr/dev-site/assets/44714406/bab3158b-80ad-45a7-a00e-604329d6637c)
+
+
+The EJB project is even simpler. At it's most basic configuration the EJB project consists of a single stateless session bean. 
+![image](https://github.com/terrybjr/dev-site/assets/44714406/a7c86d10-c0b2-4127-a7ca-d89943dfd63b)
+
+In this case our business logic simple states Hello!
+
+## btd-app-ear
+![image](https://github.com/terrybjr/dev-site/assets/44714406/39362645-6f04-4bd9-938b-9826b36ad13d)
+
+The ear consists of a pom file and the server.xml file for liberty. I won't be doing over the liberty configuration this wiki document as I'm trying to focus on the basic "bones" of an EAP project. 
+
+What is important to note though is the pom file. This module has as dependencies the EJB and WS projects 
+![image](https://github.com/terrybjr/dev-site/assets/44714406/99d0485e-8f18-4ef2-b3d0-de890ac3c262)
+
+
+![image](https://github.com/terrybjr/dev-site/assets/44714406/2bf14a09-6691-40b2-b9a3-a55139864ba4)
+
+Both of these projects get bundled into the ear file. 
 
